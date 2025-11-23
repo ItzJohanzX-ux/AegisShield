@@ -1,0 +1,52 @@
+name: AegisShield
+version: '1.0.0'
+main: com.aegisshield.AegisShield
+api-version: 1.21
+author: AegisShield Team
+description: A combined anticheat and essentials plugin.
+website: https://github.com/AegisShield/AegisShield
+
+commands:
+  fly:
+    description: Toggle flight mode.
+    usage: /<command> [player]
+    permission: aegisshield.fly
+  god:
+    description: Toggle god mode.
+    usage: /<command> [player]
+    permission: aegisshield.god
+  heal:
+    description: Heal yourself or another player.
+    usage: /<command> [player]
+    permission: aegisshield.heal
+  tp:
+    description: Teleport to a player or coordinates.
+    usage: /<command> [player] [player]
+    permission: aegisshield.tp
+  aegisshield:
+    description: Main command for AegisShield.
+    usage: /<command> [reload]
+    permission: aegisshield.admin
+
+permissions:
+  aegisshield.*:
+    description: Gives access to all AegisShield commands.
+    children:
+      aegisshield.fly: true
+      aegisshield.god: true
+      aegisshield.heal: true
+      aegisshield.tp: true
+      aegisshield.admin: true
+      aegisshield.bypass: true
+  aegisshield.fly:
+    description: Allows use of the /fly command.
+  aegisshield.god:
+    description: Allows use of the /god command.
+  aegisshield.heal:
+    description: Allows use of the /heal command.
+  aegisshield.tp:
+    description: Allows use of the /tp command.
+  aegisshield.admin:
+    description: Allows use of the /aegisshield command.
+  aegisshield.bypass:
+    description: Allows bypassing anticheat checks.
